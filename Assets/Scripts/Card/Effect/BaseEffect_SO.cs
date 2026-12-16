@@ -1,18 +1,10 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
-public class BaseEffect_SO : MonoBehaviour
+/// <summary>
+/// 卡牌效果基类
+/// </summary>
+public class BaseEffect_SO : ScriptableObject
 {
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public virtual void Effect() { }
 }

@@ -6,5 +6,7 @@ using UnityEngine;
 /// </summary>
 public class AICard : BaseCard_SO
 {
-    
+    public List<BaseEffect_SO> effects = new List<BaseEffect_SO>(); //效果组合列表
+
+
 }

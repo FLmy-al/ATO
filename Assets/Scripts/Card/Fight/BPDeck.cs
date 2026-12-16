@@ -1,7 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-
+/// <summary>
+/// BP牌组数据层
+/// </summary>
 public class BPDeck : MonoBehaviour
 {
     private List<BPCard> cards = new List<BPCard>(); //抽牌堆bp卡牌列表

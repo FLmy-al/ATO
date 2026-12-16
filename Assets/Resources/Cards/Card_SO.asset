@@ -12,7 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b7bc90f9072a6e4db12704ffb13fe9d, type: 3}
   m_Name: Card_SO
   m_EditorClassIdentifier: 
-  id: 
-  cardName: 
-  description: 
-  sprite: {fileID: 0}
+  id: 0001
+  cardName: "\u6D4B\u8BD5"
+  description: "\u6D4B\u8BD5"
+  frontSprite: {fileID: 21300000, guid: a3082c36d5996b44cb7f0bad4eb67cdb, type: 3}
+  backSprite: {fileID: 21300000, guid: 5b567c86b43e7e2489ddbf210dfbf83a, type: 3}
