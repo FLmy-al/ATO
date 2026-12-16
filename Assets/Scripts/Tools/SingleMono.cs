@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 /// <summary>
-/// Mono单例积累
+/// Mono单例基类
 /// </summary>
 /// <typeparam name="T"></typeparam>
 public class SingleMono<T> : MonoBehaviour where T : MonoBehaviour
