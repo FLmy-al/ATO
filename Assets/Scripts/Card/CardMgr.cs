@@ -33,8 +33,10 @@ public class CardMgr : BaseMgr<CardMgr>
         if (allCards.ContainsKey(id))
             return allCards[id];
         else
+        {
             Debug.LogError($"未在全部卡牌中找到id为:{id}的卡牌");
             return null;
+        } 
     }
 
 

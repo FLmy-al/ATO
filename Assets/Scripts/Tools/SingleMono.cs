@@ -7,8 +7,8 @@ using UnityEngine;
 /// <typeparam name="T"></typeparam>
 public class SingleMono<T> : MonoBehaviour where T : MonoBehaviour
 {
-    private static T Instance;
-    public static T instance
+    private static T instance;
+    public static T Instance
     {
         get
         {
@@ -16,7 +16,8 @@ public class SingleMono<T> : MonoBehaviour where T : MonoBehaviour
             {
                 //自动创建空对象并赋予对应脚本
                 GameObject obj = new GameObject();
-                obj.AddComponent<T>();
+                obj.name = typeof(T).ToString();
+                instance = obj.AddComponent<T>();
                 //切换场景时不销毁
                 DontDestroyOnLoad(obj);
             }

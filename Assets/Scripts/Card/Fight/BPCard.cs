@@ -6,9 +6,9 @@ using UnityEngine;
 /// </summary>
 public class BPCard : BaseCard_SO
 {
-    public List<BaseEffect_SO> failEffects = new List<BaseEffect_SO>(); //失败效果列表
-    public List<BaseEffect_SO> woundEffects = new List<BaseEffect_SO>(); //损伤效果列表
-    public List<BaseEffect_SO> criticalEffects = new List<BaseEffect_SO>(); //关键攻击效果列表
+    public List<EffectEntry> failEffects = new List<EffectEntry>(); //失败效果列表
+    public List<EffectEntry> woundEffects = new List<EffectEntry>(); //损伤效果列表
+    public List<EffectEntry> criticalEffects = new List<EffectEntry>(); //关键攻击效果列表
 
     public int Level; //卡牌等级
 

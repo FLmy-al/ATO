@@ -4,7 +4,6 @@ using UnityEngine;
 /// <summary>
 /// 卡牌数据基类
 /// </summary>
-[CreateAssetMenu(fileName = "Card_SO", menuName = "Card")]
 public class BaseCard_SO : ScriptableObject
 {
     public string id; //卡牌id

@@ -87,7 +87,7 @@ public class BPDeck : MonoBehaviour
     {
         if (card != null)
         {
-            cards.Add(card);
+            woundCards.Add(card);
         }
         else
         {
@@ -105,7 +105,7 @@ public class BPDeck : MonoBehaviour
         {
             if (woundCards.Contains(card))
             {
-                cards.Remove(card);
+                woundCards.Remove(card);
             }
         }
         else
