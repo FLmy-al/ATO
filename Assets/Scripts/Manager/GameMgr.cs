@@ -6,10 +6,8 @@ using UnityEngine;
 /// </summary>
 public class GameMgr : SingleMono<GameMgr>
 {
-    private void Awake()
+    protected override void SingleReady()
     {
-        //场景切换不移除
-        DontDestroyOnLoad(this);
         //卡牌管理器初始化
         CardMgr.Instance.Init();
     }

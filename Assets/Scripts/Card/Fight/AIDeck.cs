@@ -52,8 +52,8 @@ public class AIDeck : Single<AIDeck>
             foreach(AICard card in firstLevelCards)
             {
                 cards.Add(card);
-                firstLevelCards.Remove(card);
             }
+            firstLevelCards.Clear();
             //œ¥≈∆≥È≈∆∂—
             CardMgr.Instance.Shuffle<AICard>(cards);
         }else

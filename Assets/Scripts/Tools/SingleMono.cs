@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
 /// <summary>
 /// Mono单例基类
@@ -12,6 +13,7 @@ public class SingleMono<T> : MonoBehaviour where T : MonoBehaviour
     {
         get
         {
+            instance = FindAnyObjectByType<T>();
             if(instance == null)
             {
                 //自动创建空对象并赋予对应脚本
@@ -22,6 +24,32 @@ public class SingleMono<T> : MonoBehaviour where T : MonoBehaviour
                 DontDestroyOnLoad(obj);
             }
             return instance;
+        }
+    }
+
+    protected virtual void Awake()
+    {
+        if(instance != null && instance != this)
+        {
+            Destroy(instance);
+            return;
+        }else
+        {
+            instance = this as T;
+
+            DontDestroyOnLoad(gameObject);
+
+            SingleReady();
+        }
+    }
+
+    protected virtual void SingleReady() { }
+
+    protected virtual void OnDestroy()
+    {
+        if(instance == this)
+        {
+            instance = null;
         }
     }
 }

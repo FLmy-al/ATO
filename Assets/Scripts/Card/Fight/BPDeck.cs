@@ -25,6 +25,7 @@ public class BPDeck : Single<BPDeck>
             //Çå¿ÕÅÆ×é
             cards.Clear();
             discards.Clear();
+            woundCards.Clear();
             firstLevelCards.Clear();
             secondLevelCards.Clear();
             thirdLevelCards.Clear();
@@ -53,8 +54,8 @@ public class BPDeck : Single<BPDeck>
             foreach (BPCard card in firstLevelCards)
             {
                 cards.Add(card);
-                firstLevelCards.Remove(card);
             }
+            firstLevelCards.Clear();
             //Ï´ÅÆ³éÅÆ¶Ñ
             CardMgr.Instance.Shuffle<BPCard>(cards);
         }

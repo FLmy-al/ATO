@@ -13,6 +13,8 @@ public class CardMgr : Single<CardMgr>
     /// </summary>
     public void Init()
     {
+        allCards.Clear();
+
         BaseCard_SO[] baseCard_SOs = Resources.LoadAll<BaseCard_SO>("Cards"); //临时加载卡牌
 
         //将卡牌存储到字典，方便后续查找

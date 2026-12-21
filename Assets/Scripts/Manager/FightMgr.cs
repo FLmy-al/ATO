@@ -6,8 +6,8 @@ public class FightMgr : Single<FightMgr>
 {
     public bool isFight = false; //用于判断是否处于战斗中
 
-    public Titan currentChooseCharactor; //当前行动的角色
-    public Titan AttactedCharactor; //被攻击的角色
+    public Titan currentChooseCharacter; //当前行动的角色
+    public Titan AttactedCharacter; //被攻击的角色
 
     public string currentMonster; //当前对战的敌人
     public AICard currentAICard; //当前使用的AI卡

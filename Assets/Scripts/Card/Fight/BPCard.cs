@@ -4,6 +4,7 @@ using UnityEngine;
 /// <summary>
 /// BP卡牌数据层
 /// </summary>
+[CreateAssetMenu(fileName = "BPCard_SO",menuName = "BPCard_SO")]
 public class BPCard : BaseCard_SO
 {
     public List<EffectEntry> failEffects = new List<EffectEntry>(); //失败效果列表
@@ -12,7 +13,7 @@ public class BPCard : BaseCard_SO
 
     public int Level; //卡牌等级
 
-    public int wounDiff; //损伤难度
+    public int woundDiff; //损伤难度
 
     //掉落物
 
