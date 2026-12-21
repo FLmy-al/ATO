@@ -12,15 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c1b32aef55dfceb4b982fe63629db9db, type: 3}
   m_Name: AICard
   m_EditorClassIdentifier: 
-  id: 
-  cardName: 
-  description: 
-  frontSprite: {fileID: 0}
-  backSprite: {fileID: 0}
+  id: 001
+  cardName: "\u6D4B\u8BD5"
+  description: "\u6D4B\u8BD5"
+  frontSprite: {fileID: 21300000, guid: cbd91607678f3c24e940043a0b71091a, type: 3}
+  backSprite: {fileID: 21300000, guid: c5dba167cbdccdd42bf8bcf34a18be5d, type: 3}
   beforeAttackEffects: []
   attackEffects: []
   afterAttackEffects: []
-  Level: 0
-  aviodFrequency: 0
-  aviodLevel: 0
-  damageSingle: 0
+  Level: 1
+  avoidFrequency: 0
+  avoidLevel: 0
+  damageSingle: 1

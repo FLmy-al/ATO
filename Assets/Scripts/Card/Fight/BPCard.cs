@@ -12,7 +12,7 @@ public class BPCard : BaseCard_SO
 
     public int Level; //卡牌等级
 
-    public int woundLevel; //损伤难度
+    public int wounDiff; //损伤难度
 
     //掉落物
 
