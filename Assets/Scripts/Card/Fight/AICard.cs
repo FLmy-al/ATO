@@ -14,7 +14,7 @@ public class AICard : BaseCard_SO
     [Min(1)]public int Level; //卡牌等级
 
     [Min(1)]public int avoidFrequency; //躲避频率
-    [Min(1)]public int avoidLevel; //躲避难度
+    [Min(1)]public int avoidDiff; //躲避难度
 
     [Min(1)] public int damageSingle; //单次伤害量
 

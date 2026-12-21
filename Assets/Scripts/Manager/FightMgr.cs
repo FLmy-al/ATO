@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class FightMgr : BaseMgr<FightMgr>
+public class FightMgr : Single<FightMgr>
 {
     public bool isFight = false; //用于判断是否处于战斗中
 

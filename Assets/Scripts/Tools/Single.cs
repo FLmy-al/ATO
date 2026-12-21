@@ -5,7 +5,7 @@ using UnityEngine;
 /// 非Monobehaviour单例模式基类
 /// </summary>
 /// <typeparam name="T"></typeparam>
-public class BaseMgr<T> where T : class,new()
+public class Single<T> where T : class,new()
 {
     private static T instance;
 

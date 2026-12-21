@@ -4,7 +4,7 @@ using UnityEngine;
 /// <summary>
 /// 骰子管理器
 /// </summary>
-public class DiceMgr : BaseMgr<DiceMgr>
+public class DiceMgr : Single<DiceMgr>
 {
     /// <summary>
     /// 投掷数个六面骰,加上加值
@@ -14,7 +14,7 @@ public class DiceMgr : BaseMgr<DiceMgr>
         int[] results = new int[count];
         for(int i = 0;i < count;i++)
         {
-            results[i] = Random.Range(1,6) + add;
+            results[i] = Random.Range(1, 6 + 1) + add; //Range左闭右开
         }
         return results;
     }
@@ -28,7 +28,7 @@ public class DiceMgr : BaseMgr<DiceMgr>
         int[] results = new int[count];
         for (int i = 0; i < count; i++)
         {
-            results[i] = Random.Range(1, 10) + add;
+            results[i] = Random.Range(1, 10 + 1) + add; //Range左闭右开
         }
         return results;
     }

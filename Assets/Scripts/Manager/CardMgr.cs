@@ -4,7 +4,7 @@ using UnityEngine;
 /// <summary>
 /// 卡牌管理器，负责检索卡牌
 /// </summary>
-public class CardMgr : BaseMgr<CardMgr>
+public class CardMgr : Single<CardMgr>
 {
     private Dictionary<string,BaseCard_SO> allCards = new Dictionary<string,BaseCard_SO>(); //全部卡牌字典
 
@@ -39,5 +39,15 @@ public class CardMgr : BaseMgr<CardMgr>
         } 
     }
 
-
+    /// <summary>
+    /// Fisher-Yates 洗牌，原地打乱 List
+    /// </summary>
+    public void Shuffle<T>(List<T> list)
+    {
+        for (int i = list.Count - 1; i > 0; i--)
+        {
+            int j = UnityEngine.Random.Range(0, i + 1); // [0, i] 闭区间
+            (list[i], list[j]) = (list[j], list[i]);   // C# 7+ 元组交换
+        }
+    }
 }
